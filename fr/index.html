@@ -86,6 +86,10 @@
   Si vous utilisez la recherche par code-barres, une requête est envoyée à l'API Open Food Facts (openfoodfacts.org). Open Food Facts est une base de données publique à but non lucratif. Aucune donnée personnelle n'est transmise dans ce cadre.</p>
   <p><strong>Prix des carburants (facultatif) :</strong><br>
   Lorsque vous ajoutez un carburant, l'application envoie votre code postal à notre serveur (Supabase) – même sans compte. Le serveur enregistre à quelle région correspond chaque code postal, sans lien avec vous. Comme pour toute requête à un serveur, votre adresse IP intervient techniquement. Pour un code postal allemand encore inconnu, notre serveur demande une fois ses coordonnées à Nominatim (OpenStreetMap) et ne transmet que le code postal.</p>
+  <p><strong>Rapports de plantage :</strong><br>
+  Si l'application plante ou qu'une erreur technique survient, un rapport d'erreur est envoyé. Il contient l'emplacement technique de l'erreur dans le code, la version de l'application et d'iOS, le modèle de l'appareil ainsi qu'un identifiant d'installation généré aléatoirement. Vos produits, prix, noms de magasins et votre adresse e-mail ne sont pas transmis ; aucun contenu d'écran ni adresse IP n'est non plus enregistré.</p>
+  <p><strong>Statistiques d'utilisation :</strong><br>
+  Pour comprendre quelles fonctions sont utilisées, l'application transmet des événements d'utilisation anonymes – par exemple « produit créé », « offre Pro ouverte » ou le nombre de vos produits par tranches approximatives (p. ex. « 35–39 »). S'y ajoutent la version de l'application et d'iOS, le type d'appareil, la langue et la région. Vos produits, prix, noms de magasins et votre adresse e-mail ne sont pas transmis. Aucun cookie n'est utilisé ; un identifiant lié à l'appareil est chiffré de manière irréversible (haché) avant la transmission, de sorte qu'aucun lien avec vous n'est possible. Les adresses IP ne sont pas enregistrées. Vous pouvez désactiver les statistiques d'utilisation à tout moment dans les Réglages, rubrique « Mentions légales ».</p>
 
   <h2>3. Base légale</h2>
   <p>Le traitement de vos données repose sur :</p>
@@ -98,7 +102,12 @@
   <h2>4. Prestataires (sous-traitants)</h2>
   <p><strong>Supabase (compte et prix des carburants) :</strong><br>
   Pour l'authentification du compte, la synchronisation des données et les prix régionaux des carburants, nous utilisons Supabase (Supabase Inc., San Francisco, États-Unis). Le transfert de données vers les États-Unis repose sur les clauses contractuelles types de l'UE (art. 46, § 2, let. c du RGPD). Plus d'informations : <a href="https://supabase.com/privacy">supabase.com/privacy</a></p>
+  <p><strong>Sentry (rapports de plantage) :</strong><br>
+  Nous utilisons Sentry (Functional Software Inc., San Francisco, États-Unis) pour détecter et corriger les erreurs logicielles. Le traitement a lieu sur des serveurs situés dans l'Union européenne. La base légale est notre intérêt légitime à disposer d'une application stable et sans erreur (art. 6, § 1, let. f du RGPD). Les rapports d'erreur sont automatiquement supprimés au bout de 90 jours. Plus d'informations : <a href="https://sentry.io/privacy">sentry.io/privacy</a></p>
+  <p><strong>TelemetryDeck (statistiques d'utilisation) :</strong><br>
+  Nous utilisons TelemetryDeck (TelemetryDeck GmbH, Magdebourg, Allemagne) pour les statistiques d'utilisation anonymes. Le traitement a lieu sur des serveurs situés dans l'Union européenne. La base légale est notre intérêt légitime à améliorer l'application (art. 6, § 1, let. f du RGPD). Plus d'informations : <a href="https://telemetrydeck.com/privacy">telemetrydeck.com/privacy</a></p>
   <p>Tous les autres traitements de données ont lieu exclusivement en local sur votre appareil.</p>
+  <p>Si nous cessons d'utiliser l'un de ces prestataires, nous vous en informerons avec un délai raisonnable. Les produits et prix stockés localement sur votre appareil n'en sont pas affectés.</p>
 
   <h2>5. Durée de conservation</h2>
   <p>Les données locales sont conservées jusqu'à ce que vous les supprimiez manuellement dans l'application ou que vous désinstalliez l'application.</p>
@@ -117,7 +126,7 @@
   <p>Pour toute demande, contactez : <a href="mailto:inflato@gmx.de">inflato@gmx.de</a></p>
 
   <h2>7. Aucune transmission à des tiers</h2>
-  <p>Vos données ne sont jamais vendues à des tiers ni utilisées à des fins publicitaires. Aucun suivi (tracking) ni publicité comportementale n'est effectué.</p>
+  <p>Vos données ne sont ni vendues à des tiers ni utilisées à des fins publicitaires. Aucun suivi publicitaire ni publicité comportementale n'a lieu. Les rapports de plantage et statistiques d'utilisation mentionnés au point 4 servent exclusivement à la résolution technique des erreurs et à l'amélioration de l'application.</p>
 
   <h2>8. Modifications</h2>
   <p>Nous nous réservons le droit d'adapter cette politique de confidentialité si nécessaire. La version actuelle est toujours consultable dans l'application sous Réglages → Politique de confidentialité.</p>

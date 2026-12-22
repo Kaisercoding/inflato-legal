@@ -86,6 +86,10 @@
   Wenn du die Barcode-Suche verwendest, wird eine Anfrage an die Open Food Facts API (openfoodfacts.org) gesendet. Open Food Facts ist eine gemeinnützige, öffentliche Datenbank. Es werden dabei keine personenbezogenen Daten übermittelt.</p>
   <p><strong>Spritpreise (optional):</strong><br>
   Wenn du einen Kraftstoff übernimmst, sendet die App deine Postleitzahl an unseren Server (Supabase) – auch ohne Konto. Dort wird gespeichert, welche Postleitzahl zu welcher Region gehört, ohne Verknüpfung mit dir. Wie bei jedem Serveraufruf fällt dabei technisch deine IP-Adresse an. Für eine noch unbekannte deutsche Postleitzahl fragt unser Server einmal bei Nominatim (OpenStreetMap) nach deren Koordinaten und übermittelt dabei nur die Postleitzahl.</p>
+  <p><strong>Absturzberichte:</strong><br>
+  Stürzt die App ab oder tritt ein technischer Fehler auf, wird ein Fehlerbericht übermittelt. Dieser enthält den technischen Fehlerort im Programmcode, App- und iOS-Version, das Gerätemodell sowie eine zufällig erzeugte Installationskennung. Deine Produkte, Preise, Ladennamen und deine E-Mail-Adresse werden dabei nicht übermittelt; ebenso werden keine Bildschirminhalte und keine IP-Adresse gespeichert.</p>
+  <p><strong>Nutzungsstatistik:</strong><br>
+  Damit wir verstehen, welche Funktionen genutzt werden, übermittelt die App anonyme Nutzungsereignisse – etwa „Produkt angelegt“, „Pro-Angebot geöffnet“ oder die Anzahl deiner Produkte in groben Stufen (z. B. „35–39“). Dazu kommen App- und iOS-Version, Gerätetyp, Sprache und Region. Deine Produkte, Preise, Ladennamen und deine E-Mail-Adresse werden dabei nicht übermittelt. Es werden keine Cookies gesetzt; eine gerätebezogene Kennung wird vor der Übertragung unumkehrbar verschlüsselt (gehasht), sodass kein Rückschluss auf dich möglich ist. IP-Adressen werden nicht gespeichert. Du kannst die Nutzungsstatistik jederzeit in den Einstellungen unter „Rechtliches“ ausschalten.</p>
 
   <h2>3. Rechtsgrundlagen</h2>
   <p>Die Verarbeitung deiner Daten erfolgt auf Basis von:</p>
@@ -98,7 +102,12 @@
   <h2>4. Dienstleister (Auftragsverarbeitung)</h2>
   <p><strong>Supabase (Konto und Spritpreise):</strong><br>
   Für die Konto-Authentifizierung, die Datensynchronisierung und die regionalen Spritpreise nutzen wir Supabase (Supabase Inc., San Francisco, USA). Die Datenübertragung in die USA erfolgt auf Basis der EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Weitere Informationen: <a href="https://supabase.com/privacy">supabase.com/privacy</a></p>
+  <p><strong>Sentry (Absturzberichte):</strong><br>
+  Zur Erkennung und Behebung von Programmfehlern nutzen wir Sentry (Functional Software Inc., San Francisco, USA). Die Verarbeitung erfolgt auf Servern in der Europäischen Union. Rechtsgrundlage ist unser berechtigtes Interesse an einer stabilen, fehlerfreien App (Art. 6 Abs. 1 lit. f DSGVO). Fehlerberichte werden nach 90 Tagen automatisch gelöscht. Weitere Informationen: <a href="https://sentry.io/privacy">sentry.io/privacy</a></p>
+  <p><strong>TelemetryDeck (Nutzungsstatistik):</strong><br>
+  Für die anonyme Nutzungsstatistik nutzen wir TelemetryDeck (TelemetryDeck GmbH, Magdeburg, Deutschland). Die Verarbeitung erfolgt auf Servern in der Europäischen Union. Rechtsgrundlage ist unser berechtigtes Interesse an der Verbesserung der App (Art. 6 Abs. 1 lit. f DSGVO). Weitere Informationen: <a href="https://telemetrydeck.com/privacy">telemetrydeck.com/privacy</a></p>
   <p>Alle anderen Datenverarbeitungen finden ausschließlich lokal auf deinem Gerät statt.</p>
+  <p>Sollten wir die Nutzung eines dieser Dienstleister beenden, informieren wir dich mit angemessenem Vorlauf. Deine lokal auf dem Gerät gespeicherten Produkte und Preise bleiben davon unberührt.</p>
 
   <h2>5. Speicherdauer</h2>
   <p>Lokale Daten werden so lange gespeichert, bis du sie manuell in der App löschst oder die App deinstallierst.</p>
@@ -117,7 +126,7 @@
   <p>Für Anfragen wende dich an: <a href="mailto:inflato@gmx.de">inflato@gmx.de</a></p>
 
   <h2>7. Keine Weitergabe an Dritte</h2>
-  <p>Deine Daten werden nicht an Dritte verkauft oder zu Werbezwecken genutzt. Es findet kein Tracking oder verhaltensbasierte Werbung statt.</p>
+  <p>Deine Daten werden nicht an Dritte verkauft oder zu Werbezwecken genutzt. Es findet kein werbliches Tracking und keine verhaltensbasierte Werbung statt. Die unter Punkt 4 genannten Absturzberichte und Nutzungsstatistiken dienen ausschließlich der technischen Fehlerbehebung und der Verbesserung der App.</p>
 
   <h2>8. Änderungen</h2>
   <p>Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf anzupassen. Die aktuelle Version ist stets in der App unter Einstellungen → Datenschutzerklärung einsehbar.</p>

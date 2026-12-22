@@ -86,6 +86,10 @@
   If you use the barcode search, a request is sent to the Open Food Facts API (openfoodfacts.org). Open Food Facts is a non-profit, public database. No personal data is transmitted in the process.</p>
   <p><strong>Fuel prices (optional):</strong><br>
   When you add a fuel, the app sends your postal code to our server (Supabase) – even without an account. The server stores which postal code belongs to which region, without linking it to you. As with any server request, your IP address is technically involved. For a German postal code that is not yet known, our server asks Nominatim (OpenStreetMap) once for its coordinates and transmits only the postal code.</p>
+  <p><strong>Crash reports:</strong><br>
+  If the app crashes or a technical error occurs, a crash report is sent. It contains the technical error location in the program code, the app and iOS version, the device model, and a randomly generated installation identifier. Your products, prices, store names, and email address are not transmitted; no screen content or IP address is stored either.</p>
+  <p><strong>Usage statistics:</strong><br>
+  To understand which features are used, the app sends anonymous usage events – such as “product created”, “Pro offer opened” or the number of your products in rough ranges (e.g. “35–39”). This includes the app and iOS version, device type, language and region. Your products, prices, store names and email address are not transmitted. No cookies are set; a device-related identifier is irreversibly encrypted (hashed) before transmission, so it cannot be traced back to you. IP addresses are not stored. You can turn off usage statistics at any time in Settings under “Legal”.</p>
 
   <h2>3. Legal basis</h2>
   <p>Your data is processed on the basis of:</p>
@@ -98,7 +102,12 @@
   <h2>4. Service providers (data processors)</h2>
   <p><strong>Supabase (account and fuel prices):</strong><br>
   We use Supabase (Supabase Inc., San Francisco, USA) for account authentication, data synchronization and regional fuel prices. Data is transferred to the USA on the basis of the EU Standard Contractual Clauses (Art. 46(2)(c) GDPR). More information: <a href="https://supabase.com/privacy">supabase.com/privacy</a></p>
+  <p><strong>Sentry (crash reports):</strong><br>
+  We use Sentry (Functional Software Inc., San Francisco, USA) to detect and fix software errors. Processing takes place on servers within the European Union. The legal basis is our legitimate interest in a stable, error-free app (Art. 6(1)(f) GDPR). Crash reports are automatically deleted after 90 days. More information: <a href="https://sentry.io/privacy">sentry.io/privacy</a></p>
+  <p><strong>TelemetryDeck (usage statistics):</strong><br>
+  We use TelemetryDeck (TelemetryDeck GmbH, Magdeburg, Germany) for anonymous usage statistics. Processing takes place on servers within the European Union. The legal basis is our legitimate interest in improving the app (Art. 6(1)(f) GDPR). More information: <a href="https://telemetrydeck.com/privacy">telemetrydeck.com/privacy</a></p>
   <p>All other data processing takes place exclusively on your device.</p>
+  <p>Should we stop using one of these service providers, we will inform you with reasonable advance notice. Your products and prices stored locally on your device remain unaffected.</p>
 
   <h2>5. Retention period</h2>
   <p>Local data is stored until you manually delete it in the app or uninstall the app.</p>
@@ -117,7 +126,7 @@
   <p>For inquiries, please contact: <a href="mailto:inflato@gmx.de">inflato@gmx.de</a></p>
 
   <h2>7. No disclosure to third parties</h2>
-  <p>Your data is never sold to third parties or used for advertising purposes. There is no tracking and no behavior-based advertising.</p>
+  <p>Your data is not sold to third parties or used for advertising purposes. There is no advertising tracking and no behavior-based advertising. The crash reports and usage statistics mentioned in point 4 serve exclusively for technical error resolution and improving the app.</p>
 
   <h2>8. Changes</h2>
   <p>We reserve the right to update this privacy policy as needed. The current version is always available in the app under Settings → Privacy Policy.</p>
