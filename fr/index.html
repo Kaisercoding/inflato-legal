@@ -82,6 +82,11 @@
     <li>Vos produits et données de prix enregistrés (pour la synchronisation entre appareils)</li>
     <li>Jeton d'appareil (pour les notifications push, si activées)</li>
   </ul>
+  <p><strong>Prix communautaires (avec un compte uniquement) :</strong><br>
+  Lorsque vous êtes connecté et que vous saisissez un prix pour un produit avec un code-barres et un magasin, l'application partage ce prix avec les autres utilisateurs. Sont transmis le code-barres, le magasin, le pays, le prix, la date et l'indication s'il s'agissait d'une offre. Pour les enseignes dont les magasins pratiquent des prix différents (p. ex. Rewe, Edeka), votre code postal s'y ajoute, sauf pour leurs marques propres. Si vous partagez une page produit Amazon avec l'application, le vendeur en ligne, le numéro d'article et le prix sont transmis. Si vous ajoutez un produit en scannant son code-barres, son nom, sa catégorie et sa contenance peuvent aussi être ajoutés au catalogue commun. Si vous activez la notification pour un prix ou partagez une page produit Amazon, nous enregistrons quel produit vous suivez et à quel endroit.</p>
+  <p>Les autres utilisateurs voient le prix, sa date et le nombre de personnes qui l'ont signalé (pour les prix en magasin, même s'il n'y a qu'un seul signalement), mais pas leur identité. Sur notre serveur, chaque signalement est lié à votre compte.</p>
+  <p>Nous supprimons les signalements de prix en magasin dès que la date du prix remonte à plus de 97 jours, et ceux de prix en ligne au bout de 7 jours. Un prix en magasin confirmé par plusieurs personnes reste enregistré sans lien avec vous.</p>
+  <p>Lors d'un scan, l'application envoie le code-barres à notre serveur, même sans compte, afin de proposer le nom et la contenance. Rien n'est enregistré à cette occasion.</p>
   <p><strong>Recherche de produits (facultatif) :</strong><br>
   Si vous utilisez la recherche par code-barres, une requête est envoyée à l'API Open Food Facts (openfoodfacts.org). Open Food Facts est une base de données publique à but non lucratif. Aucune donnée personnelle n'est transmise dans ce cadre.</p>
   <p><strong>Prix des carburants (facultatif) :</strong><br>
@@ -111,7 +116,7 @@
 
   <h2>5. Durée de conservation</h2>
   <p>Les données locales sont conservées jusqu'à ce que vous les supprimiez manuellement dans l'application ou que vous désinstalliez l'application.</p>
-  <p>Les données de compte chez Supabase sont conservées jusqu'à ce que vous supprimiez votre compte via Réglages → Compte et données → Supprimer. Ensuite, toutes les données sont définitivement et irrévocablement supprimées.</p>
+  <p>Les données de compte chez Supabase sont conservées jusqu'à ce que vous supprimiez votre compte via Réglages → Compte et données → Supprimer. Elles sont alors définitivement supprimées. Exception : les contributions au catalogue commun (nom, catégorie et contenance pour un code-barres) et les signalements d'entrées erronées sont conservés sans lien avec vous.</p>
 
   <h2>6. Vos droits</h2>
   <p>Conformément au RGPD, vous disposez des droits suivants :</p>
