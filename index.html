@@ -82,6 +82,11 @@
     <li>Deine eingetragenen Produkte und Preisdaten (für die Synchronisierung zwischen Geräten)</li>
     <li>Geräte-Token (für Push-Benachrichtigungen, sofern aktiviert)</li>
   </ul>
+  <p><strong>Gemeinschaftspreise (nur mit Konto):</strong><br>
+  Wenn du angemeldet bist und für ein Produkt mit Barcode und Geschäft einen Preis einträgst, teilt die App diesen Preis mit anderen Nutzern. Übertragen werden Barcode, Geschäft, Land, Preis, Datum und die Angabe, ob es ein Angebot war. Bei Ketten, deren Filialen unterschiedliche Preise haben (z. B. Rewe, Edeka), kommt deine Postleitzahl hinzu, außer bei deren Eigenmarken. Teilst du eine Amazon-Produktseite an die App, werden Händler, Artikelnummer und Preis übertragen. Legst du ein Produkt per Barcode-Scan an, können außerdem Name, Kategorie und Füllmenge in den gemeinsamen Produktkatalog einfließen. Aktivierst du die Benachrichtigung zu einem Preis oder teilst du eine Amazon-Produktseite, speichern wir, welches Produkt du wo beobachtest.</p>
+  <p>Andere Nutzer sehen den Preis, sein Datum und wie viele Personen ihn gemeldet haben (bei Ladenpreisen auch schon bei einer einzigen Meldung), aber nicht, wer das war. Auf unserem Server ist jede Meldung mit deinem Konto verknüpft.</p>
+  <p>Meldungen zu Ladenpreisen löschen wir, sobald das Datum des Preises mehr als 97 Tage zurückliegt, Meldungen zu Online-Preisen nach 7 Tagen. Ein von mehreren Personen bestätigter Ladenpreis bleibt ohne Bezug zu dir gespeichert.</p>
+  <p>Beim Scannen fragt die App den Barcode auch ohne Konto bei unserem Server ab, um Name und Füllmenge vorzuschlagen. Dabei wird nichts gespeichert.</p>
   <p><strong>Produktsuche (optional):</strong><br>
   Wenn du die Barcode-Suche verwendest, wird eine Anfrage an die Open Food Facts API (openfoodfacts.org) gesendet. Open Food Facts ist eine gemeinnützige, öffentliche Datenbank. Es werden dabei keine personenbezogenen Daten übermittelt.</p>
   <p><strong>Spritpreise (optional):</strong><br>
@@ -111,7 +116,7 @@
 
   <h2>5. Speicherdauer</h2>
   <p>Lokale Daten werden so lange gespeichert, bis du sie manuell in der App löschst oder die App deinstallierst.</p>
-  <p>Konto-Daten bei Supabase werden gespeichert, bis du deinen Account über Einstellungen → Account &amp; Daten löschen entfernst. Danach werden alle Daten unwiderruflich gelöscht.</p>
+  <p>Konto-Daten bei Supabase werden gespeichert, bis du deinen Account über Einstellungen → Account &amp; Daten löschen entfernst. Danach werden sie unwiderruflich gelöscht. Ausnahme: Beiträge zum gemeinsamen Produktkatalog (Name, Kategorie, Füllmenge zu einem Barcode) und Meldungen fehlerhafter Einträge bleiben ohne Verknüpfung zu dir erhalten.</p>
 
   <h2>6. Deine Rechte</h2>
   <p>Gemäß DSGVO hast du folgende Rechte:</p>

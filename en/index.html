@@ -82,6 +82,11 @@
     <li>Your saved products and price data (for synchronization between devices)</li>
     <li>Device token (for push notifications, if enabled)</li>
   </ul>
+  <p><strong>Community prices (account only):</strong><br>
+  When you are signed in and enter a price for a product that has a barcode and a store, the app shares that price with other users. The barcode, store, country, price, date and whether it was a special offer are transmitted. For chains whose branches charge different prices (e.g. Rewe, Edeka), your postal code is added, except for their own brands. If you share an Amazon product page with the app, the retailer, item number and price are transmitted. If you add a product by scanning its barcode, its name, category and package size may also be added to the shared product catalog. If you turn on notifications for a price or share an Amazon product page, we store which product you are watching and where.</p>
+  <p>Other users see the price, its date and how many people reported it (for in-store prices even if there is only one report), but not who they were. On our server, every report is linked to your account.</p>
+  <p>We delete reports of in-store prices once the date of the price is more than 97 days old, and reports of online prices after 7 days. An in-store price confirmed by several people remains stored without any link to you.</p>
+  <p>When you scan, the app also sends the barcode to our server without an account in order to suggest the name and package size. Nothing is stored in the process.</p>
   <p><strong>Product search (optional):</strong><br>
   If you use the barcode search, a request is sent to the Open Food Facts API (openfoodfacts.org). Open Food Facts is a non-profit, public database. No personal data is transmitted in the process.</p>
   <p><strong>Fuel prices (optional):</strong><br>
@@ -111,7 +116,7 @@
 
   <h2>5. Retention period</h2>
   <p>Local data is stored until you manually delete it in the app or uninstall the app.</p>
-  <p>Account data at Supabase is stored until you delete your account via Settings → Account &amp; Data → Delete. After that, all data is permanently and irrevocably deleted.</p>
+  <p>Account data at Supabase is stored until you delete your account via Settings → Account &amp; Data → Delete. It is then permanently deleted. Exception: contributions to the shared product catalog (name, category and package size for a barcode) and reports of faulty entries are kept without any link to you.</p>
 
   <h2>6. Your rights</h2>
   <p>Under the GDPR, you have the following rights:</p>
