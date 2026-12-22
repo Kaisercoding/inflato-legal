@@ -63,7 +63,7 @@
 <body>
 <main>
   <h1>Politique de confidentialité</h1>
-  <p class="stand">Inflato · Mise à jour : juillet 2026</p>
+  <p class="stand">Inflato · Mise à jour : décembre 2026</p>
 
   <h2>1. Responsable du traitement</h2>
   <p>Le responsable du traitement des données dans cette application est :</p>
@@ -84,6 +84,8 @@
   </ul>
   <p><strong>Recherche de produits (facultatif) :</strong><br>
   Si vous utilisez la recherche par code-barres, une requête est envoyée à l'API Open Food Facts (openfoodfacts.org). Open Food Facts est une base de données publique à but non lucratif. Aucune donnée personnelle n'est transmise dans ce cadre.</p>
+  <p><strong>Prix des carburants (facultatif) :</strong><br>
+  Lorsque vous ajoutez un carburant, l'application envoie votre code postal à notre serveur (Supabase) – même sans compte. Le serveur enregistre à quelle région correspond chaque code postal, sans lien avec vous. Comme pour toute requête à un serveur, votre adresse IP intervient techniquement. Pour un code postal allemand encore inconnu, notre serveur demande une fois ses coordonnées à Nominatim (OpenStreetMap) et ne transmet que le code postal.</p>
 
   <h2>3. Base légale</h2>
   <p>Le traitement de vos données repose sur :</p>
@@ -94,8 +96,8 @@
   </ul>
 
   <h2>4. Prestataires (sous-traitants)</h2>
-  <p><strong>Supabase (uniquement en cas d'utilisation d'un compte) :</strong><br>
-  Pour l'authentification du compte et la synchronisation des données, nous utilisons Supabase (Supabase Inc., San Francisco, États-Unis). Le transfert de données vers les États-Unis repose sur les clauses contractuelles types de l'UE (art. 46, § 2, let. c du RGPD). Plus d'informations : <a href="https://supabase.com/privacy">supabase.com/privacy</a></p>
+  <p><strong>Supabase (compte et prix des carburants) :</strong><br>
+  Pour l'authentification du compte, la synchronisation des données et les prix régionaux des carburants, nous utilisons Supabase (Supabase Inc., San Francisco, États-Unis). Le transfert de données vers les États-Unis repose sur les clauses contractuelles types de l'UE (art. 46, § 2, let. c du RGPD). Plus d'informations : <a href="https://supabase.com/privacy">supabase.com/privacy</a></p>
   <p>Tous les autres traitements de données ont lieu exclusivement en local sur votre appareil.</p>
 
   <h2>5. Durée de conservation</h2>
